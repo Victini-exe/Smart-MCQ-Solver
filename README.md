@@ -1,9 +1,6 @@
 ## Check out the application!
 https://smart-mcq-solver-23f1002926.streamlit.app/
 
-## Overview
-
-````markdown
 # 🧠 Smart MCQ Solver
 
 A machine-learning based web application that predicts and ranks the most likely correct answer for a five-option multiple-choice question.
@@ -51,7 +48,6 @@ The deployed application displays:
 
 The final prediction pipeline is:
 
-```text
                    User Input
                        │
                        ▼
@@ -80,7 +76,7 @@ The final prediction pipeline is:
                        │
                        ▼
                    Top 3
-````
+
 
 ### Final ensemble weights
 
