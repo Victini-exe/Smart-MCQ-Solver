@@ -1,7 +1,3 @@
-Absolutely. Since the app is now deployed and tested successfully, I recommend a README that is **professional but not overly long**, and that clearly distinguishes the competition model from a general-purpose question-answering system.
-
-Paste the following into `README.md`:
-
 ````markdown
 # 🧠 Smart MCQ Solver
 
@@ -506,21 +502,3 @@ Streamlit Community Cloud
 ```
 
 ````
-
-### One small recommendation
-
-After creating `README.md`, run:
-
-```bash
-git status
-````
-
-Then:
-
-```bash
-git add README.md
-git commit -m "Add project documentation"
-git push
-```
-
-Because your Streamlit app is already connected to this GitHub repository, the README change won't affect the deployed application code, but it will make the repository much more presentable for evaluation.
