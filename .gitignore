@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+
+Kaggle Competition Files/
+
+test_artifacts.py
+test_inference.py
+evaluate_deployment.py
+
+.DS_Store

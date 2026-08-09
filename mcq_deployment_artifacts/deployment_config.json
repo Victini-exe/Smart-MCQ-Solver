@@ -1,0 +1,28 @@
+{
+  "tfidf_models": [
+    "ref_full_w12",
+    "full_w12_C2",
+    "full_w13_char",
+    "core_w12_char",
+    "concat_char",
+    "best_hp"
+  ],
+  "tfidf_ensemble_weight": 0.1,
+  "pairwise_weight": 0.8,
+  "cross_encoder_weight": 0.1,
+  "cross_encoder_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "classes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "options": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ]
+}

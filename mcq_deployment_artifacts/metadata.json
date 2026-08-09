@@ -1,0 +1,21 @@
+{
+  "classes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "options": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "tfidf_base_weight": 0.1,
+  "pairwise_weight": 0.8,
+  "cross_encoder_weight": 0.1,
+  "cross_encoder_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "tfidf_note": "Average of the five TF-IDF configurations plus the best-HP configuration, matching notebook construction."
+}
